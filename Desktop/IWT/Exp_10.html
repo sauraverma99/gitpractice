@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible Student Portal</title>
+</head>
+<body>
+    <header>
+        <h1>ABC College</h1>
+        <p>Student Portal</p>
+    </header>
+
+    <nav aria-label="Main Navigation">
+        <a href="#home">Home</a> |
+        <a href="#about">About</a> |
+        <a href="#courses">Courses</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+    <main>
+        <section id="home">
+            <h2>Welcome to ABC College</h2>
+            <img src="college.jpg" alt="ABC College campus building" width="300">
+            <p>Welcome to our college portal. Explore academic information and student facilities.</p>
+        </section>
+
+        <section id="about">
+            <h2>About Us</h2>
+            <p>ABC College provides quality education and helps students develop their skills.</p>
+        </section>
+
+        <section id="courses">
+            <h2>Our Courses</h2>
+            <ul>
+                <li>B.Tech Computer Science</li>
+                <li>Bachelor of Business Administration</li>
+                <li>Bachelor of Computer Applications</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Form</h2>
+
+            <form>
+                <label for="name">Student Name:</label>
+                <input type="text" id="name" name="name" required>
+                <br><br>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" required>
+                <br><br>
+
+                <label for="message">Your Message:</label>
+                <br>
+               <textarea id="message" name="message" rows="4" cols="30"></textarea>
+                <br><br>
+
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 ABC College. All Rights Reserved.</p>
+        <a href="#home">Back to Top</a>
+    </footer>
+
+</body>
+</html>
